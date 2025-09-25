@@ -1,0 +1,14 @@
+{
+  "name": "jestprueba",
+  "version": "1.0.0",
+  "main": "sum.js",
+  "scripts": {
+    "test": "jest",
+    "reverse": "node reverseString.js"
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
